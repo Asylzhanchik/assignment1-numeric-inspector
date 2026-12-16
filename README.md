@@ -13,7 +13,7 @@ The project includes data declaration, data transfer, arithmetic operations, and
 The development environment is SASM IDE with the NASM assembler, x86-64 architecture, and Intel syntax.
 
 **SASM environment configuration**
-![Environment](docs/screenshots/01_environment.png)
+![SASM settings](docs/screenshots/1_settings_sasm.png)
 
 The .data section stores initialized variables, the .bss section reserves memory for results, and the .text section contains instructions.
 
@@ -32,7 +32,7 @@ Signed integers can represent positive and negative numbers. Negative integers u
 The x86-64 architecture uses little-endian byte ordering. Therefore, qword_value (0x1122334455667788) is stored in memory as 88 77 66 55 44 33 22 11.
 
 **Little-endian representation**
-![Little-endian](docs/screenshots/09_little_endian.png)
+![Little-endian](docs/screenshots/9_little-endian.png)
 
 ## D. Implementation and Results
 

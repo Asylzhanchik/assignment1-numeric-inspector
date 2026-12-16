@@ -1,0 +1,12 @@
+# Build files
+*.exe
+*.obj
+*.o
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Build directories
+build/
